@@ -2,19 +2,24 @@
 
 **Independent AI decision accountability for high-consequence decisions.**
 
-A Forge record can be verified by a third party without trusting Forge.
+Forge checks what an AI agent or automated workflow is about to do, before it happens, against your organization's own rules. Every decision produces a signed record that anyone can verify without trusting Forge.
 
-Forge works beside enterprise AI and automated workflows. It turns customer-controlled evidence into a defensible proof trail showing what mattered, what rule applied, what uncertainty remained, what cleared or escalated, and where human authority stayed.
+## How it works
 
-## For technical teams
+- **Beside your systems, not inside them.** Forge sits one step before the action. Your agent or workflow asks through the SDK or API, and Forge answers allow, hold for a person, or block.
+- **Deterministic.** Forge is solely deterministic code; there is no AI or LLM inside it.
+- **Shadow first.** A pilot starts in shadow mode: Forge records what it would have decided and changes nothing. You turn on enforcement when the results justify it.
+- **Signed records.** Each decision record is signed and can be checked offline against keys you pin in advance.
 
-- Contract-scoped API integration into existing systems and agent workflows
-- Private and on-premises deployment options
-- Customer-controlled evidence, policy, escalation, and execution authority
-- Verification without requiring another operating dashboard
+## For technical and security teams
 
-Forge is built for enterprise and federal environments. Product source, customer integrations, security materials, and technical diligence artifacts remain private by design and are shared through a controlled review process.
+- **Runs in your environment.** Forge runs on your own infrastructure or cloud account. It is delivered as image files, so your hosts need no internet access, and nothing updates itself. Security fixes ship as Forge releases that you apply through your own change process.
+- **Your keys and your data.** Records stay in your database, under your keys. Forge sends nothing back to Forge Orbital.
+- **Fails closed.** If Forge cannot give a valid answer, the action waits or is refused; it never goes ahead unchecked.
+- **Security testing.** In December 2026 we completed an internal security code review and an internal penetration test, mapped to the OWASP API Security Top 10 and OWASP ASVS Level 2. A summary is available under NDA, and your security team is welcome to test Forge during a pilot.
+
+Product source, integrations and technical diligence materials are private and shared through a controlled review process.
 
 The Forge solution was assessed as Awardable on the U.S. Department of Defense CDAO Tradewinds Solutions Marketplace.
 
-[Website](https://forgeorbital.com) · [Joseph Varga on X](https://x.com/joeyvarga_)
+[Website](https://forgeorbital.com)
